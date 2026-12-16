@@ -32,15 +32,12 @@ export default function NotesTaker() {
   const [content, setContent] = useState('');
   const [selectedId, setSelectedId] = useState(null);
   const [searchTerm, setSearchTerm] = useState('');
-  const [storageError, setStorageError] = useState('');
 
   useEffect(() => {
     try {
       window.localStorage.setItem(STORAGE_KEY, JSON.stringify(notes));
-      setStorageError('');
     } catch (error) {
-      console.error('Could not save notes:', error);
-      setStorageError('Your notes could not be saved in this browser. Check available storage settings.');
+      console.error('Could not save notes. Browser storage may be unavailable or full:', error);
     }
   }, [notes]);
 
@@ -102,7 +99,6 @@ export default function NotesTaker() {
           <p className="mt-2 text-sm text-gray-400">Your notes are stored locally in this browser.</p>
         </header>
 
-        {storageError && <p role="alert" className="mb-4 rounded-lg border border-amber-400/30 bg-amber-400/10 p-3 text-sm text-amber-200">{storageError}</p>}
 
         <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
           <aside className="rounded-2xl border border-white/20 bg-white/10 p-5 shadow-2xl backdrop-blur-xl">
