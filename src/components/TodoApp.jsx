@@ -29,15 +29,12 @@ export default function TodoApp() {
   const [tasks, setTasks] = useState(readTasks);
   const [text, setText] = useState('');
   const [filter, setFilter] = useState('all');
-  const [storageError, setStorageError] = useState('');
 
   useEffect(() => {
     try {
       window.localStorage.setItem(STORAGE_KEY, JSON.stringify(tasks));
-      setStorageError('');
     } catch (error) {
-      console.error('Could not save tasks:', error);
-      setStorageError('Your tasks could not be saved in this browser. Check available storage settings.');
+      console.error('Could not save tasks. Browser storage may be unavailable or full:', error);
     }
   }, [tasks]);
 
@@ -106,7 +103,6 @@ export default function TodoApp() {
             </button>
           </form>
 
-          {storageError && <p role="alert" className="mt-3 text-sm text-amber-300">{storageError}</p>}
 
           <div className="mt-6 rounded-[2rem] border border-white/10 bg-slate-950/80 p-4 shadow-lg shadow-slate-950/30">
             <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
