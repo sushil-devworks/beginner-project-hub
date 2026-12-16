@@ -1,16 +1,106 @@
-# React + Vite
+# Beginner Project Hub
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A collection of beginner-friendly web applications built with React. The project brings four useful mini-apps together behind one simple launcher, with a dark glassmorphism-style interface.
 
-Currently, two official plugins are available:
+## Projects included
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+| App | What it does |
+| --- | --- |
+| **Calculator** | Performs basic arithmetic operations, including addition, subtraction, multiplication, division, and modulo. |
+| **Todo App** | Lets you add tasks, mark them as complete, filter tasks by status, and clear completed tasks. Tasks are saved in the browser's local storage. |
+| **Notes Taker** | Create, edit, search, and delete notes. Notes are saved in the browser's local storage. |
+| **Weather Tracker** | Search for a city and view current weather conditions, temperature, feels-like temperature, humidity, wind speed, and pressure. Weather and geocoding data are provided by the [Open-Meteo API](https://open-meteo.com/). |
 
-## React Compiler
+## Tech stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React 19** — component-based user interface
+- **Vite** — development server and production build
+- **React Router** — navigation between the launcher and mini-apps
+- **Tailwind CSS 4** — styling and responsive layouts
+- **AOS** — scroll and entrance animations
+- **Lucide React** — interface icons
+- **Browser Local Storage** — persistence for Todo tasks and Notes
+- **Open-Meteo** — geocoding and weather data
 
-## Expanding the ESLint configuration
+## Getting started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+- [Node.js](https://nodejs.org/) (a current LTS release is recommended)
+- npm (included with Node.js)
+
+### Install and run locally
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/sushil-devworks/beginner-project-hub.git
+   ```
+
+2. Open the project directory:
+
+   ```bash
+   cd beginner-project-hub
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL printed by Vite in your browser.
+
+## Available scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the local development server. |
+| `npm run build` | Build the app for production. |
+| `npm run preview` | Preview the production build locally. |
+| `npm run lint` | Run ESLint checks. |
+
+## Project structure
+
+```text
+beginner-project-hub/
+├── public/
+│   ├── favicon.svg
+│   └── icons.svg
+├── src/
+│   ├── assets/
+│   ├── components/
+│   │   ├── Calc.jsx
+│   │   ├── NotesTaker.jsx
+│   │   ├── TodoApp.jsx
+│   │   └── Weather.jsx
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── vite.config.js
+```
+
+## Data and API notes
+
+- Todo tasks and notes are stored in the current browser's local storage. They are not synced between devices or browsers.
+- The Weather Tracker uses Open-Meteo's public geocoding and forecast endpoints. It needs an internet connection to retrieve weather data.
+- No backend or account system is configured in the current project.
+
+## Contributing
+
+Contributions and beginner-friendly improvements are welcome. You can open an issue to report a bug or suggest an idea, or submit a pull request with a focused change.
+
+When contributing, please keep components readable and test the affected app in the browser.
+
+## License
+
+No license is currently specified for this repository. Please contact the repository owner before reusing or distributing the code.
