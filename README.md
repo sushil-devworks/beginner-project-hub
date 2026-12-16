@@ -1,35 +1,93 @@
 # Beginner Project Hub
 
-A collection of beginner-friendly web applications built with React. The project brings four useful mini-apps together behind one simple launcher, with a dark glassmorphism-style interface.
+**Find your next coding project. Learn by building.**
 
-## Projects included
+Beginner Project Hub is a platform concept designed to help people who are learning programming discover practical project ideas, choose something that matches their current skill level, and build real things while learning.
 
-| App | What it does |
-| --- | --- |
-| **Calculator** | Performs basic arithmetic operations, including addition, subtraction, multiplication, division, and modulo. |
-| **Todo App** | Lets you add tasks, mark them as complete, filter tasks by status, and clear completed tasks. Tasks are saved in the browser's local storage. |
-| **Notes Taker** | Create, edit, search, and delete notes. Notes are saved in the browser's local storage. |
-| **Weather Tracker** | Search for a city and view current weather conditions, temperature, feels-like temperature, humidity, wind speed, and pressure. Weather and geocoding data are provided by the [Open-Meteo API](https://open-meteo.com/). |
+Instead of staring at a blank editor and wondering what to make next, learners should be able to explore a curated collection of project ideas, understand what each project involves, and find a clear starting point.
+
+## The goal
+
+Make it easier for beginners to move from **learning concepts** to **building projects**.
+
+The platform is intended to help learners:
+
+- Discover project ideas across different areas of development.
+- Find projects suitable for their experience level.
+- Filter ideas by programming language, framework, or technology.
+- Understand the objective, expected features, and concepts practised in a project.
+- Gradually take on more challenging projects as their skills grow.
+
+## Planned experience
+
+The following describes the intended direction of the product. These are product goals, not a claim that every feature is already implemented.
+
+### Explore project ideas
+
+Browse a collection of practical project ideas, with useful descriptions and clear categories.
+
+### Choose a skill level
+
+Ideas can be organized into levels such as:
+
+- **Beginner** — small projects for practising fundamentals.
+- **Intermediate** — projects that combine multiple concepts and introduce more involved logic.
+- **Advanced** — larger projects that require stronger technical knowledge and planning.
+
+### Filter by technology
+
+Find ideas based on the tools you want to practise, for example:
+
+- HTML and CSS
+- JavaScript
+- React
+- Node.js
+- Python
+- Other languages, frameworks, and tools as the collection grows
+
+### Understand each project
+
+A project detail page could include:
+
+- Project overview and learning objective
+- Suggested skill level
+- Recommended technologies
+- Core features to build
+- Concepts you will practise
+- Optional challenges to extend the project
+
+## Who is it for?
+
+- Students learning programming.
+- New developers who need hands-on practice.
+- Self-taught learners building their first portfolio.
+- Anyone who wants structured inspiration for their next coding project.
+
+## Current development status
+
+Beginner Project Hub is under development. The repository currently contains an early React/Vite prototype and sample mini-app components. The project discovery experience described above is the intended product direction and is still being developed.
 
 ## Tech stack
 
-- **React 19** — component-based user interface
-- **Vite** — development server and production build
-- **React Router** — navigation between the launcher and mini-apps
-- **Tailwind CSS 4** — styling and responsive layouts
-- **AOS** — scroll and entrance animations
-- **Lucide React** — interface icons
-- **Browser Local Storage** — persistence for Todo tasks and Notes
-- **Open-Meteo** — geocoding and weather data
+The current codebase uses:
 
-## Getting started
+- **React 19** — user interface
+- **Vite** — development server and production build
+- **React Router** — client-side navigation
+- **Tailwind CSS 4** — styling and responsive layouts
+- **AOS** — entrance animations
+- **Lucide React** — icons
+
+The technology stack and architecture may evolve as the platform's project catalogue and discovery features are implemented.
+
+## Run locally
 
 ### Prerequisites
 
 - [Node.js](https://nodejs.org/) (a current LTS release is recommended)
 - npm (included with Node.js)
 
-### Install and run locally
+### Setup
 
 1. Clone the repository:
 
@@ -37,7 +95,7 @@ A collection of beginner-friendly web applications built with React. The project
    git clone https://github.com/sushil-devworks/beginner-project-hub.git
    ```
 
-2. Open the project directory:
+2. Enter the project directory:
 
    ```bash
    cd beginner-project-hub
@@ -55,52 +113,28 @@ A collection of beginner-friendly web applications built with React. The project
    npm run dev
    ```
 
-5. Open the local URL printed by Vite in your browser.
+5. Open the local URL printed by Vite.
 
 ## Available scripts
 
 | Command | Description |
 | --- | --- |
-| `npm run dev` | Start the local development server. |
-| `npm run build` | Build the app for production. |
+| `npm run dev` | Start the development server. |
+| `npm run build` | Create a production build. |
 | `npm run preview` | Preview the production build locally. |
 | `npm run lint` | Run ESLint checks. |
 
-## Project structure
-
-```text
-beginner-project-hub/
-├── public/
-│   ├── favicon.svg
-│   └── icons.svg
-├── src/
-│   ├── assets/
-│   ├── components/
-│   │   ├── Calc.jsx
-│   │   ├── NotesTaker.jsx
-│   │   ├── TodoApp.jsx
-│   │   └── Weather.jsx
-│   ├── App.jsx
-│   ├── App.css
-│   ├── index.css
-│   └── main.jsx
-├── index.html
-├── package.json
-└── vite.config.js
-```
-
-## Data and API notes
-
-- Todo tasks and notes are stored in the current browser's local storage. They are not synced between devices or browsers.
-- The Weather Tracker uses Open-Meteo's public geocoding and forecast endpoints. It needs an internet connection to retrieve weather data.
-- No backend or account system is configured in the current project.
-
 ## Contributing
 
-Contributions and beginner-friendly improvements are welcome. You can open an issue to report a bug or suggest an idea, or submit a pull request with a focused change.
+Ideas, feedback, and beginner-friendly contributions are welcome.
 
-When contributing, please keep components readable and test the affected app in the browser.
+- Suggest useful project categories or learning levels.
+- Share feedback on how project ideas should be presented.
+- Report bugs or propose improvements through GitHub Issues.
+- Submit focused pull requests with clear descriptions.
+
+Please keep contributions accessible to learners and explain the purpose of significant changes.
 
 ## License
 
-No license is currently specified for this repository. Please contact the repository owner before reusing or distributing the code.
+No license is currently specified for this repository. Until a license is added, the code should not be assumed to be available for reuse or redistribution.
